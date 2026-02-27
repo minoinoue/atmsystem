@@ -1,0 +1,4 @@
+- read document, sketch entity, method will be used (DONE)
+- Design Layer Architure (DONE)
+- Create Entity, Enum
+- write service, repo, controller for ADMIN
