@@ -1,10 +1,12 @@
-package com.fpt.software.atm_system.Entity;
+package com.fpt.software.atm_system.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "admins")

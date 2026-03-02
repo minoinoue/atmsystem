@@ -9,5 +9,4 @@ class AtmSystemApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }

@@ -1,4 +1,4 @@
-package com.fpt.software.atm_system.Enum;
+package com.fpt.software.atm_system.enums;
 
 public enum TransactionType {
     DEPOSIT,

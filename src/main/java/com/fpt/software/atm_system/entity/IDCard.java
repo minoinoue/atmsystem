@@ -1,4 +1,4 @@
-package com.fpt.software.atm_system.Entity;
+package com.fpt.software.atm_system.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

@@ -1,6 +1,6 @@
-package com.fpt.software.atm_system.Entity;
+package com.fpt.software.atm_system.entity;
 
-import com.fpt.software.atm_system.Enum.TransactionType;
+import com.fpt.software.atm_system.enums.TransactionType;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -26,6 +26,7 @@ public class Transaction {
     private String particulars;
     private String targetCardNumber;
     private BigDecimal balanceAfter;
+    private BigDecimal balanceBefore;
 
     @ManyToOne
     @JoinColumn(name = "card_number")

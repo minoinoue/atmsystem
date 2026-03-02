@@ -1,4 +1,4 @@
-package com.fpt.software.atm_system.Entity;
+package com.fpt.software.atm_system.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -7,6 +7,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.math.BigDecimal;
+import java.util.List;
 
 @Entity
 @Table(name = "account")
@@ -26,5 +27,5 @@ public class Account {
     private User user;
 
     @OneToMany(mappedBy = "account", cascade = CascadeType.ALL)
-    private IDCard idCards;
+    private List<IDCard> idCards;
 }

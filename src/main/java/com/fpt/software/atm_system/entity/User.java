@@ -1,9 +1,9 @@
-package com.fpt.software.atm_system.Entity;
+package com.fpt.software.atm_system.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
-import com.fpt.software.atm_system.Enum.UserStatus;
+import com.fpt.software.atm_system.enums.UserStatus;
 
 import java.util.List;
 

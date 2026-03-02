@@ -19,3 +19,5 @@ Không bước nào được bỏ.
 @Column(precision = 12, scale = 2):
 + Precision: Chỉ lượng chữ số có thể lưu trữ, không tính dấu phẩy
 + Scale: Số chữ số sau dấu phẩy.
+
+TK admin: admin01/ 123
